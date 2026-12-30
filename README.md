@@ -1,5 +1,6 @@
 # Sorting-Visualizer
-[7:19 pm, 30/12/2026] Nishad NS: Weekend 01 – Project Documentation
+
+Weekend 01 – Project Documentation
 1. Project Name:
 Sorting & Searching Visualizer
 2. Problem Statement:
@@ -15,7 +16,7 @@ JavaScript – Logic and functionality.
 VS Code – Code editor.
 5. How the Technology Works:
 HTML creates the page, CSS styles it, and JavaScript performs sorting and searching operations.
-[7:20 pm, 30/12/2026] Nishad NS: 6. Implementation:
+6. Implementation:
 Created a basic webpage.
 Added an array of numbers.
 Implemented Bubble Sort using JavaScript.
